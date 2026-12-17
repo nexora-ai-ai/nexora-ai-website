@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NEXORA AI helps South African small businesses organise customer enquiries, follow up leads and reduce repetitive admin with practical AI solutions.">
+  <meta name="theme-color" content="#080d1b">
+  <title>NEXORA AI | Work Smarter. Grow Faster.</title>
+  <style>
+    :root{--bg:#080d1b;--panel:#101a2e;--panel2:#14233d;--blue:#168bff;--cyan:#55d7ff;--ink:#f4f7fc;--muted:#aab8cc;--line:rgba(172,199,232,.16);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(8,13,27,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em}.mark{width:39px;height:39px;border:1px solid rgba(85,215,255,.55);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:24px;font-weight:900;box-shadow:0 0 28px rgba(22,139,255,.2)}
+    .brand small{display:block;font-size:9px;letter-spacing:.24em;color:var(--muted);font-weight:600;margin-top:-4px}
+    .navlinks{display:flex;gap:25px;align-items:center;color:#d3deec;font-size:14px}.navlinks a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:linear-gradient(110deg,#0878ef,#20b8f0);color:white;font-weight:750;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(22,139,255,.18)}
+    .btn.secondary{background:transparent;border:1px solid var(--line);box-shadow:none}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+    .hero{position:relative;overflow:hidden;padding:94px 0 82px;background:radial-gradient(ellipse at 78% 30%,rgba(22,139,255,.23),transparent 38%),radial-gradient(ellipse at 12% 80%,rgba(32,184,240,.10),transparent 36%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(100,170,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(100,170,255,.14) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+    .eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}
+    .gradient{background:linear-gradient(100deg,#fff 20%,#7bdfff 72%,#168bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:19px;color:#c0ccdc;max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .micro{font-size:12px;color:var(--muted);margin-top:18px}
+    .visual{border:1px solid rgba(85,215,255,.23);border-radius:24px;padding:22px;background:linear-gradient(145deg,rgba(20,35,61,.96),rgba(10,18,34,.92));box-shadow:0 25px 80px rgba(0,0,0,.3);transform:rotate(1deg)}
+    .visual-head{display:flex;justify-content:space-between;align-items:center;color:#c8d8ea;font-size:12px;margin-bottom:18px}.live{color:#72e7b0}.chat{padding:14px;border-radius:14px;background:#0b1426;margin:10px 0;border:1px solid var(--line);font-size:14px}.chat.user{margin-left:40px;background:#10315a}.chat small{display:block;color:#8da4c1;font-size:10px;margin-bottom:5px}.status{display:flex;gap:9px;align-items:center;color:#9eb2cb;font-size:12px;margin-top:18px}.dot{width:8px;height:8px;border-radius:50%;background:#55d7a5;box-shadow:0 0 12px #55d7a5}
+    section{padding:82px 0}.section-head{max-width:700px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 13px}.section-head p{color:var(--muted);margin:0}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,rgba(16,26,46,.96),rgba(12,20,36,.96));border:1px solid var(--line);border-radius:18px;padding:25px}.icon{width:43px;height:43px;border-radius:12px;background:rgba(22,139,255,.13);display:grid;place-items:center;color:var(--cyan);font-size:21px;margin-bottom:18px}.card h3{margin:0 0 9px;font-size:19px}.card p,.card li{color:var(--muted);font-size:14px}.card ul{padding-left:19px;margin:12px 0 0}
+    .band{background:linear-gradient(110deg,rgba(16,46,82,.8),rgba(13,25,46,.85));border-block:1px solid var(--line)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(8,13,27,.42)}.num{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.15em}.step h3{font-size:17px;margin:10px 0 6px}.step p{color:var(--muted);font-size:14px;margin:0}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;align-items:stretch}.price-card{position:relative}.price-card.featured{border-color:rgba(22,139,255,.65);box-shadow:0 0 35px rgba(22,139,255,.1)}.price{font-size:37px;font-weight:850;letter-spacing:-.04em;margin:12px 0}.price span{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}.price-card ul{min-height:150px}.note{font-size:12px;color:var(--muted);margin-top:16px}
+    .cta{border-radius:24px;padding:45px;background:radial-gradient(ellipse at 85% 10%,rgba(22,139,255,.25),transparent 40%),linear-gradient(120deg,#122746,#0d1729);border:1px solid rgba(85,215,255,.22);display:flex;justify-content:space-between;gap:30px;align-items:center}.cta h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0}.cta p{color:var(--muted);max-width:620px;margin:0}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;color:#dce7f4}input,select,textarea{width:100%;background:#0a1426;border:1px solid var(--line);border-radius:10px;padding:13px;color:var(--ink);font:inherit}textarea{min-height:115px;resize:vertical}.form-help{font-size:12px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.visual{max-width:560px}.grid3,.pricing{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.cta{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}nav{height:66px}.navlinks{display:none}.hero{padding:68px 0 60px}section{padding:62px 0}.grid3,.pricing,.steps{grid-template-columns:1fr}.card{padding:21px}.cta{padding:28px 22px}form{grid-template-columns:1fr}.field.full{grid-column:auto}.price-card ul{min-height:0}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="mark">N</span><span>NEXORA AI<small>WORK SMARTER. GROW FASTER.</small></span></a>
+      <div class="navlinks"><a href="#solutions">Solutions</a><a href="#how">How it works</a><a href="#pricing">Packages</a><a href="#about">About</a></div>
+      <a class="btn" href="#contact">Book a demo</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">AI-powered business solutions · South Africa</div>
+        <h1>Make everyday work <span class="gradient">work smarter.</span></h1>
+        <p class="lead">NEXORA AI helps small businesses organise customer enquiries, follow up leads and reduce repetitive admin with practical, human-supervised AI solutions.</p>
+        <div class="actions"><a class="btn" href="#contact">Book a free discovery call</a><a class="btn secondary" href="#how">See how it works</a></div>
+        <p class="micro">Practical AI. Clear processes. People stay in control.</p>
+      </div>
+      <div class="visual" aria-label="Illustrative customer enquiry assistant preview">
+        <div class="visual-head"><strong>✦ NEXORA BUSINESS ASSISTANT</strong><span class="live">● DEMO PREVIEW</span></div>
+        <div class="chat user"><small>NEW CUSTOMER ENQUIRY</small>Hi, I need a quote for a service at my home. Can someone help?</div>
+        <div class="chat"><small>NEXORA AI · DRAFT RESPONSE</small>Thanks for getting in touch. We can help. Could you share your area, the service you need and a suitable time for our team to contact you?</div>
+        <div class="chat"><small>LEAD SUMMARY</small>Request captured · Details needed · Owner review required</div>
+        <div class="status"><span class="dot"></span> Human approval before customer-facing action</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Less admin. Better customer follow-through.</h2><p>Start with one process that slows your business down. We help make it simpler, more consistent and easier to manage.</p></div>
+      <div class="grid3">
+        <article class="card"><div class="icon">✉</div><h3>Customer enquiry support</h3><p>Prepare helpful, consistent replies to common questions and organise the details a team needs to respond.</p></article>
+        <article class="card"><div class="icon">◎</div><h3>Lead organisation</h3><p>Capture enquiries, track their status and make the next follow-up action visible instead of relying on memory.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Follow-up workflows</h3><p>Create reminders and repeatable follow-up steps so potential customers are less likely to be overlooked.</p></article>
+        <article class="card"><div class="icon">▤</div><h3>Admin assistance</h3><p>Draft quotations, emails, summaries and reports from information supplied and checked by your business.</p></article>
+        <article class="card"><div class="icon">✧</div><h3>Marketing support</h3><p>Plan content, draft promotional messages and turn your offers into clear, on-brand communications.</p></article>
+        <article class="card"><div class="icon">⌘</div><h3>Workflow automation</h3><p>Map repetitive tasks and, where suitable, connect tools to reduce manual copying and routine work.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">A clear, practical process</div><h2>AI that fits the way you work.</h2><p>We start small, prove value and only automate what makes sense for your team.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">01 / DISCOVER</div><h3>Understand your workflow</h3><p>We learn where enquiries, follow-ups or admin tasks get stuck.</p></div>
+        <div class="step"><div class="num">02 / DESIGN</div><h3>Build a simple solution</h3><p>We map the process, agree the rules and prepare a working demonstration.</p></div>
+        <div class="step"><div class="num">03 / LAUNCH</div><h3>Test with your team</h3><p>We set up the agreed workflow and keep people in control of important actions.</p></div>
+        <div class="step"><div class="num">04 / IMPROVE</div><h3>Measure and refine</h3><p>We review what is useful, fix friction and identify the next improvement.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Simple starting packages</div><h2>A practical place to begin.</h2><p>Indicative launch packages for straightforward, human-supervised services. Final scope and any third-party software costs are agreed before work begins.</p></div>
+      <div class="pricing">
+        <article class="card price-card"><div class="eyebrow">STARTER</div><h3>AI Business Starter</h3><div class="price">R499 <span>/ month*</span></div><ul><li>Reply and FAQ templates</li><li>Basic enquiry tracker</li><li>Admin drafting assistance</li><li>Monthly check-in</li></ul><a class="btn secondary" href="#contact">Ask about Starter</a></article>
+        <article class="card price-card featured"><div class="eyebrow">GROWTH · POPULAR</div><h3>AI Business Growth</h3><div class="price">R999 <span>/ month*</span></div><ul><li>Everything in Starter</li><li>Lead follow-up workflow</li><li>Booking or enquiry process support</li><li>Monthly activity summary</li></ul><a class="btn" href="#contact">Ask about Growth</a></article>
+        <article class="card price-card"><div class="eyebrow">PROFESSIONAL</div><h3>AI Business Pro</h3><div class="price">R1,999 <span>/ month*</span></div><ul><li>Everything in Growth</li><li>Custom workflow configuration</li><li>Additional process optimisation</li><li>Priority support by agreement</li></ul><a class="btn secondary" href="#contact">Ask about Pro</a></article>
+      </div>
+      <p class="note">*Indicative introductory pricing, not a binding offer. Setup fees, usage limits, support hours, integrations and third-party subscriptions may be quoted separately. We confirm scope before accepting a project.</p>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap">
+      <div class="cta">
+        <div><div class="eyebrow">Built for South African SMEs</div><h2>Small business. <span class="gradient">Big potential.</span></h2><p>NEXORA AI makes practical AI easier to adopt — with clear processes, transparent scope and human oversight. No hype, just useful improvements.</p></div>
+        <a class="btn" href="#contact">Let's improve your workflow</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Start a conversation</div><h2>Tell us what is slowing your business down.</h2><p>Request a no-obligation discovery conversation. Share only general business information here — do not submit sensitive customer or employee data.</p></div>
+      <form id="leadForm">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Full name"></div>
+        <div class="field"><label for="business">Business name</label><input id="business" name="business" autocomplete="organization" required placeholder="Business name"></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="field"><label for="industry">Industry</label><select id="industry" name="industry" required><option value="">Choose an industry</option><option>Retail / online store</option><option>Trades / home services</option><option>Hospitality / tourism</option><option>Property</option><option>Professional services</option><option>Other</option></select></div>
+        <div class="field full"><label for="need">What would you like to improve?</label><textarea id="need" name="need" required placeholder="For example: responding to enquiries, tracking leads or following up quotations."></textarea></div>
+        <div class="field full"><button class="btn" type="submit">Prepare my enquiry</button><p class="form-help" id="formHelp">This form prepares an email enquiry to NEXORA AI using our contact email address.</p></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>NEXORA AI</strong><br>Work Smarter. Grow Faster.</div><div>South Africa · Practical AI business solutions</div><div>© <span id="year"></span> NEXORA AI. All rights reserved.</div></div></footer>
+<script>
+  // Website enquiries are sent to the NEXORA AI contact inbox.
+  const BUSINESS_EMAIL = "baartmankennitho728@gmail.com";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("leadForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    if (BUSINESS_EMAIL.startsWith("REPLACE-")) {
+      document.getElementById("formHelp").textContent = "Setup needed: edit index.html and replace BUSINESS_EMAIL with your real business email address, then publish again.";
+      return;
+    }
+    const d = new FormData(this);
+    const subject = encodeURIComponent("NEXORA AI website enquiry — " + d.get("business"));
+    const body = encodeURIComponent(
+      "Name: " + d.get("name") + "\nBusiness: " + d.get("business") +
+      "\nEmail: " + d.get("email") + "\nIndustry: " + d.get("industry") +
+      "\nWhat they want to improve: " + d.get("need")
+    );
+    window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + subject + "&body=" + body;
+  });
+</script>
+</body>
+</html>
